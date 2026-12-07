@@ -1,5 +1,5 @@
 <h2>OriginOS WEB</h2>
-OOSP - OriginWEB open source project
+ - OriginWEB open source project
 
 &nbsp;&nbsp;&nbsp;
 
